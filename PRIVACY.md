@@ -8,4 +8,4 @@ GitHub Secrets). No data is sold or shared, and no other people's data is
 collected. Access can be removed at https://myaccount.google.com/permissions
 
 Google Privacy Policy: https://policies.google.com/privacy
-Contact: YOUR_EMAIL
+Contact:kirankn73@gmail.com
